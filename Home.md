@@ -5,4 +5,4 @@ This small software just display the image and have two function.
 2. Change scale with mouse wheel. The center position for zooming is mouse pointer.
 These functions are written in Views/Behavior.
 
-This is my MVVM model training. Unfortunately, there is no code in VM and M LOL
+This is my MVVM model training. Unfortunately, this program does not have MV and M lol
